@@ -1,4 +1,4 @@
-# TaskFlow - Collaborative Project Management Platform
+# TaskGest - Collaborative Project Management Platform
 
 ## Description
 A full-stack web application for managing collaborative projects and tasks within teams.
@@ -31,7 +31,7 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=yourpassword
 DB_NAME=taskflow
-JWT_SECRET=taskflow_secret_key_2024
+JWT_SECRET=taskgest_secret_key_2024
 
 # DATABASE SETUP
 source database/schema.sql
@@ -39,10 +39,10 @@ source database/seed.sql
 
 # TEST USERS
 Email                          Password          Role
-arielle@taskflow.com           password          Admin
+arielle@taskgest.com           password          Admin
 arielletoukam6301@gmail.com    password          Admin
-ellesnailedit@taskflow.com     password          Member
-Jean@taskflow.com              password          Member
+ellesnailedit@taskgest.com     password          Member
+Jean@taskgest.com              password          Member
 
 
 # API ENDPOINTS

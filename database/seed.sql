@@ -1,9 +1,9 @@
 USE taskflow;
 
 INSERT INTO users (nom, email, password, role) VALUES
-('Admin User', 'admin@taskflow.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin'),
-('Jean Member', 'jean@taskflow.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'member'),
-('Sis Member', 'ellesnailedit@taskflow.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'member');
+('Admin User', 'admin@taskgest.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin'),
+('Jean Member', 'jean@taskgest.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'member'),
+('Sis Member', 'ellesnailedit@gmail.com', '$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'member');
 
 INSERT INTO projects (titre, description, createur_id) VALUES
 ('Website Redesign', 'Redesign the company website', 1),

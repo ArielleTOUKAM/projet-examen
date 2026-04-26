@@ -31,7 +31,7 @@ const Login = () => {
   return (
     <div className="auth-container">
       <div className="auth-card">
-        <h2>Welcome to TaskFlow</h2>
+        <h2>Welcome to TaskGest</h2>
         <form onSubmit={handleSubmit}>
           <input
             type="email"

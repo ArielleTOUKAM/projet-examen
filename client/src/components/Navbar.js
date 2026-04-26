@@ -14,7 +14,7 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="navbar-brand">
-        <Link to="/projects">TaskFlow</Link>
+        <Link to="/projects">TaskGest</Link>
       </div>
       <div className="navbar-menu">
         <Link to="/projects">Projects</Link>
